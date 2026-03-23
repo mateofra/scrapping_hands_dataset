@@ -1,0 +1,56 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Dataset directories (generated/downloaded data)
+flickr_hands/
+flickr_hands_filtered/
+open_images_hands/
+open_images_hands_filtered/
+stock_hands/
+stock_hands_filtered/
+wikimedia_hands/
+wikimedia_hands_filtered/
+data/
+dataset/
+datasets/
+
+# Large media files
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tiff
+*.tif
+*.gif
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Large archives and binary artifacts
+*.zip
+*.tar
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.parquet
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.pb
+*.ckpt
